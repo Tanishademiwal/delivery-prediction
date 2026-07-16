@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Food Delivery Prediction</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🍔 Food Delivery Time Prediction</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="distance" placeholder="Distance (KM)" required>
+
+<select name="traffic">
+<option>low</option>
+<option>medium</option>
+<option>high</option>
+</select>
+
+<select name="weather">
+<option>sunny</option>
+<option>cloudy</option>
+<option>rainy</option>
+</select>
+
+<select name="vehicle">
+<option>bike</option>
+<option>scooter</option>
+<option>bicycle</option>
+</select>
+
+<input type="number" name="prep" placeholder="Preparation Time" required>
+
+<button>Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

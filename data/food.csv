@@ -1,0 +1,11 @@
+﻿Distance,Traffic,Weather,Vehicle,Preparation_Time,Delivery_Time
+2,low,sunny,bike,25,33
+5,medium,cloudy,scooter,47,31
+8,high,rainy,bicycle,48,9
+3,low,sunny,bike,46,38
+10,medium,cloudy,scooter,38,42
+6,high,rainy,bicycle,25,1
+12,low,sunny,bike,43,34
+4,medium,cloudy,scooter,23,12
+7,high,rainy,bicycle,35,21
+9,low,sunny,bike,39,48
